@@ -1,15 +1,12 @@
 # Loopwink downloads
 
-Official downloads for Loopwink, Clickwink and Movewink from Monty Moo Studios.
+Official downloads from Monty Moo Studios.
 
-**Downloads are not published yet.** This repository currently hosts the update list only.
+- [Loopwink 1.0.6-linux.4 for Linux](https://github.com/mikemaldy86/Loopwink-Downloads/releases/tag/v1.0.6-linux.4) includes the AppImage, Debian package, SHA-256 checksums, detached GPG signature and public release key. It requires x86-64 and X11. The validated environment is Linux Mint 22.3 Cinnamon. [Linux installation and verification](https://getloopwink.com/linux/)
+- [Loopwink for Windows](https://getloopwink.com/#download-windows) is distributed through the Microsoft Store.
 
-- Clickwink and Movewink are always free.
-- Loopwink keeps its existing free and licensed features. Downloading it does not unlock paid features.
-- Beta releases are unfinished test versions. Use the release notes to choose the correct Windows, Intel Mac or Apple Silicon Mac download.
+One Loopwink Pro license covers up to three devices across Windows and Linux. If you already own Pro, use your existing key. Clickwink and Movewink are free as standalone apps. The tools built into Loopwink are part of Pro.
 
-This is a downloads-only repository. Application source and private licence signing keys are kept separately.
+This repository holds downloads and update metadata. Application source and private signing keys are kept separately. GitHub receives ordinary download requests.
 
-Updates are checked only when you choose **Check for updates** in the app. Loopwink places it in Settings → Help; standalone Clickwink and Movewink place it on the main screen. The app checks the public update list and offers the matching release page. It does not install updates automatically or upload recordings, settings or licence information. GitHub receives ordinary download requests.
-
-Older installed versions need one manual installation of an update-enabled build before this feature appears.
+For Linux updates, install or run the replacement package when a new release is available. The Windows Store edition updates through the Microsoft Store. Standalone builds that offer **Check for updates** can read the public update list and show a release page when you select that command.
